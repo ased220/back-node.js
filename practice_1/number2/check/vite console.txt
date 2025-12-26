@@ -1,0 +1,51 @@
+Brothertebedva Brotherbigboss!
+
+Microsoft Windows [Version 10.0.22631.4317]
+(c) Корпорация Майкрософт (Microsoft Corporation). Все права защищены.
+
+C:\Users\Maga>npm create vite@latest
+Need to install the following packages:
+create-vite@5.5.4
+Ok to proceed? (y) y
+
+
+> npx
+> create-vite
+
+√ Project name: ... vite-project
+√ Select a framework: » React
+√ Select a variant: » JavaScript + SWC
+
+Scaffolding project in C:\Users\Maga\vite-project...
+
+Done. Now run:
+
+  cd vite-project
+  npm install
+  npm run dev
+
+
+C:\Users\Maga> cd vite-project
+
+C:\Users\Maga\vite-project>npm install
+
+added 210 packages, and audited 211 packages in 24s
+
+98 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+
+C:\Users\Maga\vite-project>npm run dev
+
+> vite-project@0.0.0 dev
+> vite
+
+
+  VITE v5.4.10  ready in 1017 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+  ➜  press h + enter to show help
+
+

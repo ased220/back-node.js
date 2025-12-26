@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <form action="/update" method="post"> -->
+        <div>
+
+            <% let i = 0;
+                for(let record of records) { %>
+                    <% %>
+                    <div>
+                        <div>
+                            <%= record.name %>
+                            <%= record.date %>
+                            <%= record.time %>
+                        </div>
+                        <div>
+
+                        </div>
+                    </div>
+            <% i++; }%>
+        </div>
+        <!-- <input type="submit" /> -->
+    <!-- </form> -->
+     <!-- if isAdmin === true -->
+    <% if (user.isAdmin) { %>
+        <a href="/check">Просмотреть все записи </a>
+    <% }%>
+    <form action='/update' method='POST'>
+        <input type="text" name="name" />
+        <label for="date">Дата:</label>
+        <input type="date" name="date" >
+        <label for="time">Время:</label>
+        <input type="time" name="time" >
+        <input type="submit" name="add" value="Add">
+        <input type="submit" name="add" value="Delete">
+    </form>
+
+    <% if (errorMessage == 'Пожалуйста, заполните все поля.') { %>
+        <!-- <script> alert('Пожалуйста, заполните все поля.') </script> -->
+        <div>
+            <h1>Пожалуйста, заполните все поля.</h1>
+        </div> 
+    <% } %>
+    <% if ( errorMessage == 'Время занято. Время события должно отличаться минимум на 60 минут от других') { %>
+        <!-- <script> alert('Время занято. Время события должно отличаться минимум на 60 минут от других') </script> -->
+        <div>
+            <h1>Время занято. Время события должно отличаться минимум на 60 минут от других</h1>
+        </div> 
+    <% } %>
+    <% if ( errorMessage == 'Вы успешно записаны') { %>
+        <!-- <script> alert('Вы успешно записаны') </script> -->
+        <div>
+            <h1>Вы успешно записаны</h1>
+        </div> 
+    <% } %>
+</body>
+</html>

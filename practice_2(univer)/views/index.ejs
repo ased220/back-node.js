@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .todo {
+            display: flex;
+            margin-bottom: 10px;
+        }
+
+        .todo-done {
+            margin-left:20px;
+        }
+    </style>
+</head>
+<body>
+    <form action='/update' method="POST">
+        <div>
+            <% let i = 0;
+                for(let todo of todos) { %>
+                <div class="todo">
+                    <div class="todo-name">
+                        <%= todo.name %>
+                    </div>
+                    <div class="todo-done">
+                        <input type="checkbox" name="item<%= i %>"
+                            <%- todo.done ? 'checked': ''%> >
+                    </div>
+                </div>
+            <% i++; } %>    
+        </div>
+        <input type="submit">
+    </form>
+    <form action='/add' method='POST'>
+        <input type='text' name='name' />
+        <input type='submit' name='add' value='Add' />
+    </form>
+</body>
+</html>
